@@ -1,3 +1,8 @@
+Adım atmak kulun niyetidir...
+# ilahi-adalet
+Fikir Sahibi: ...
+
+
 # ilahi-adalet
 
 *Fikir Sahibi:* Emin Demirtaş ([@emindmirts](https://www.threads.net/@emindmirts) / [@espee677](https://www.threads.net/@espee677))  

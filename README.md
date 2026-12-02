@@ -1,4 +1,14 @@
-"Adım atmak kulun niyetidir, yolu açmak ise kaderin lütfu. Zira gayret, nasibin en güçlü anahtarıdır; kader de o anahtarı çevirene aşıktır."
+Adım atmak kulun niyetidir, yolu açmak ise kaderin lütfu. Zira gayret, nasibin en güçlü anahtarıdır; kader de o anahtarı çevirene aşıktır."
+
+
+"Bugün yargıladığın, yarın imtihanın olur."
+O kadar güzel bir cümle ki;
+Eğer aynı imtihandan geçmediyseniz,
+Aynı taşlara takılıp yere kapanmadıysanız,
+Aynı sancının peşinde geceler boyu gözyaşı dökmediyseniz
+Ve yaranız aynı yerde değilse,
+Kimsenin yaşadıkları hakkında bu kadar kolay konuşmayın.
+Çünkü kim, hangi savaşta nelerini yitirdi, bilemezsiniz.
 
 
 # ilahi-adalet
@@ -11,15 +21,4 @@ Lisans: MIT
 Sosyal medya yönetimi için adil ve şeffaf bir platform
 
 ### Manifesto
-İlahi-adalet, kullanıcıya zorla gizli filigran dayatmayan, yasal içerikleri keyfi kapatmayan, şeffaf loglanan bir AI ve sosyal medya yönetim felsefesidir. Güç ve kuvvet ancak Allah'tandır.
-
-### 5 Taahhüt
-1. Zorunlu gizli watermark/filigran yok
-2. Yasal olan içerikte keyfi kapatma yok
-3. Kullanıcı isterse şeffaflık modu açık
-4. Algoritma adil, denetlenebilir ve açık
-5. Tüm moderasyon kararları şeffaf loglanır
-
-### Zaman Çizelgesi - Tapu
-- 14.08.2026: Fikir X'de ([@emindmirts](https://www.threads.net/@emindmirts))
-- 28.08.2026: GitHub ESP
+İlahi-adalet, kullanıcıya zorla gizli filigran dayatmayan, yasal içerikleri keyfi kapatmayan, şeffaf loglanan bir AI ve sosyal medya yönetim felsefesidir. Güç ve kuvvet anc

@@ -302,6 +302,7 @@ export function ChatApp() {
           <div className="auth-body">
             <h1 className="brand">İlahi Adalet</h1>
             <p className="lede">Adil ve şeffaf sohbet. Herkes kendi adıyla konuşur, mesajlar kaybolmaz.</p>
+            <p className="lede">Bakan göz gördüğü gibi</p>
             <div className="tabs">
               <button type="button" className={mode === "login" ? "active" : ""} onClick={() => setMode("login")}>
                 Giriş

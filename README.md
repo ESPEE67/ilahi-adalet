@@ -31,3 +31,23 @@ Adım atmak kulun niyetidir, yolu açmak ise kaderin lütfu.
 - Yedek Tapu: github.com/ESPEE67/ilahi-adalet-yedek
 
 *Tapu Tarihi: 14 Ağustos 2026*
+
+---
+
+### Sohbet
+
+Bu depodaki ilk kullanılabilir sürüm, **İlahi Adalet** adlı Türkçe bir sohbet uygulamasıdır.
+
+- Kayıt olun, görünen adınızla giriş yapın.
+- **Genel** kanalında herkes yazışır.
+- Kişiler listesinden birini seçerek özel mesaj açın.
+- Yeni mesajlar sayfa yenilenmeden gelir; yeniledikten sonra da durur.
+
+Yerelde çalıştırmak için:
+
+```bash
+npm install
+npm run dev
+```
+
+Uygulama `http://127.0.0.1:3000` adresinde açılır. Yerel geliştirmede mesajlar `.pglite` klasöründe tutulur. Yayınlanan sürüm kendi Postgres veritabanını kullanır.

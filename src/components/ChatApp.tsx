@@ -322,6 +322,15 @@ export function ChatApp() {
   if (!user) {
     return (
       <main className="auth-page">
+        <div className="landing-wrap">
+        <a
+          className="instagram-link"
+          href="https://www.instagram.com/ilahiadalet.tr/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram: @ilahiadalet.tr
+        </a>
         <div className="landing">
         <section className="auth-card">
           <div className="auth-hero">
@@ -400,6 +409,7 @@ export function ChatApp() {
             <h2 id="yeni-yil-duasi">2027 Duası</h2>
             <blockquote>{YENI_YIL_DUASI}</blockquote>
           </section>
+        </div>
         </div>
         </div>
       </main>

@@ -57,8 +57,27 @@ img {
     linear-gradient(180deg, #f8f1e6 0%, #efe2cf 100%);
 }
 
-.landing {
+.landing-wrap {
   width: min(920px, 100%);
+  display: grid;
+  gap: 14px;
+}
+
+.instagram-link {
+  justify-self: start;
+  color: var(--gold-deep);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 8px 2px;
+}
+
+.instagram-link:hover,
+.instagram-link:focus-visible {
+  text-decoration: underline;
+}
+
+.landing {
+  width: 100%;
   display: grid;
   gap: 18px;
   align-items: start;

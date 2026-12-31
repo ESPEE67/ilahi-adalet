@@ -27,7 +27,7 @@ Adım atmak kulun niyetidir, yolu açmak ise kaderin lütfu.
 ---
 ### Bağlantılar
 - GitHub: github.com/ESPEE67/ilahi-adalet
-- Instagram: [@emindmirts](https://www.threads.net/@emindmirts)
+- Instagram: [@ilahiadalet.tr](https://www.instagram.com/ilahiadalet.tr/)
 - Yedek Tapu: github.com/ESPEE67/ilahi-adalet-yedek
 
 *Tapu Tarihi: 14 Ağustos 2026*

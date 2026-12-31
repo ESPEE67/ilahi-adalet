@@ -23,8 +23,23 @@ export function publicUser(row: { id: string; username: string; display_name: st
   return { id: row.id, username: row.username, displayName: row.display_name };
 }
 
+const TURKISH_ASCII: Record<string, string> = {
+  ç: "c",
+  ğ: "g",
+  ı: "i",
+  ö: "o",
+  ş: "s",
+  ü: "u",
+  â: "a",
+  î: "i",
+  û: "u",
+};
+
 export function normalizeUsername(value: string): string {
-  return value.trim().toLowerCase();
+  let username = value.trim().replace(/^@+/, "").toLocaleLowerCase("tr-TR");
+  username = username.replace(/[çğıöşüâîû]/g, (letter) => TURKISH_ASCII[letter] ?? letter);
+  username = username.replace(/[\s.\-]+/g, "_").replace(/_+/g, "_").replace(/^_|_$/g, "");
+  return username;
 }
 
 export function validUsername(value: string): boolean {

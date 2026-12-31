@@ -52,6 +52,17 @@ function initials(name: string): string {
     .join("");
 }
 
+const GUNUN_SOZU = `rahatın yarısı
+~ başkalarının hâline bakmamaktır…
+huzurun sırrı
+~ nasibinde olana razı olmaktır…
+sabrın güzelliği
+~ her gecikmede bir hayır aramaktır…
+edebin kemali
+~ haddini ve yerini bilmektir…
+hikmetin özü
+~ susmaktır…`;
+
 function formatTime(value: string): string {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return "";
@@ -228,6 +239,7 @@ export function ChatApp() {
       });
       setUser(data.user);
       setPassword("");
+      if (window.matchMedia("(max-width: 800px)").matches) setMobileThread(true);
     } catch (error) {
       setAuthError(error instanceof Error ? error.message : "Giriş yapılamadı.");
     } finally {
@@ -295,6 +307,7 @@ export function ChatApp() {
   if (!user) {
     return (
       <main className="auth-page">
+        <div className="landing">
         <section className="auth-card">
           <div className="auth-hero">
             <Image src="/selam.png" alt="İlahi Adalet" width={549} height={732} priority />
@@ -323,6 +336,9 @@ export function ChatApp() {
                   onChange={(event) => setUsername(event.target.value)}
                   autoComplete="username"
                   autoCapitalize="none"
+                  autoCorrect="off"
+                  spellCheck={false}
+                  enterKeyHint="next"
                   required
                 />
               </label>
@@ -344,6 +360,7 @@ export function ChatApp() {
                   value={password}
                   onChange={(event) => setPassword(event.target.value)}
                   autoComplete={mode === "login" ? "current-password" : "new-password"}
+                  enterKeyHint="go"
                   required
                 />
               </label>
@@ -352,9 +369,18 @@ export function ChatApp() {
                 {busy ? "Bekleyin…" : mode === "login" ? "Giriş yap" : "Hesap oluştur"}
               </button>
             </form>
-            <p className="hint">Kullanıcı adı küçük harf, rakam ve alt çizgi içerebilir. Şifre en az 8 karakterdir.</p>
+            <p className="hint">
+              {mode === "register"
+                ? "Yeni üyelik için Kayıt seçili olmalı. Adınızı yazabilirsiniz; boşluk ve Türkçe harfler kullanıcı adına çevrilir. Şifre en az 8 karakterdir."
+                : "Hesabınız varsa Giriş yapın. Şifre en az 8 karakterdir."}
+            </p>
           </div>
         </section>
+        <section className="quote-card" aria-labelledby="gunun-sozu">
+          <h2 id="gunun-sozu">Günün Sözü</h2>
+          <blockquote>{GUNUN_SOZU}</blockquote>
+        </section>
+        </div>
       </main>
     );
   }

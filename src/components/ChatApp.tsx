@@ -63,6 +63,21 @@ edebin kemali
 hikmetin özü
 ~ susmaktır…`;
 
+const YENI_YIL_DUASI = `Allah’ım;
+Yeni yılımıza hayır,
+Kalbimize huzur,
+Evimize bereket,
+Ömrümüze sağlık,
+Sevdiklerimize mutluluk ver.
+
+Dertlerimizi dermanla,
+Dualarımızı kabul ile,
+Günlerimizi güzelliklerle doldur.
+
+Yeni yıl hepimize hayırlı olsun.
+
+Âmin. 🤍✨`;
+
 function formatTime(value: string): string {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return "";
@@ -376,10 +391,16 @@ export function ChatApp() {
             </p>
           </div>
         </section>
-        <section className="quote-card" aria-labelledby="gunun-sozu">
-          <h2 id="gunun-sozu">Günün Sözü</h2>
-          <blockquote>{GUNUN_SOZU}</blockquote>
-        </section>
+        <div className="landing-notes">
+          <section className="quote-card" aria-labelledby="gunun-sozu">
+            <h2 id="gunun-sozu">Günün Sözü</h2>
+            <blockquote>{GUNUN_SOZU}</blockquote>
+          </section>
+          <section className="quote-card" aria-labelledby="yeni-yil-duasi">
+            <h2 id="yeni-yil-duasi">2027 Duası</h2>
+            <blockquote>{YENI_YIL_DUASI}</blockquote>
+          </section>
+        </div>
         </div>
       </main>
     );

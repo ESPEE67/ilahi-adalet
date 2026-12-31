@@ -195,6 +195,11 @@ img {
   line-height: 1.4;
 }
 
+.landing-notes {
+  display: grid;
+  gap: 18px;
+}
+
 .quote-card {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -223,7 +228,7 @@ img {
     grid-template-columns: minmax(0, 440px) minmax(280px, 1fr);
   }
 
-  .quote-card {
+  .landing-notes {
     margin-top: 28px;
   }
 }

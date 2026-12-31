@@ -29,7 +29,7 @@ export async function POST(request: Request) {
   const password = asString(body.password);
 
   if (!validUsername(username)) {
-    return json({ error: "Kullanıcı adı 3-24 karakter olmalı; harf, rakam ve alt çizgi kullanılabilir." }, 400);
+    return json({ error: "Kullanıcı adı 3-24 karakter olmalı. Adınızı yazabilirsiniz; boşluklar alt çizgiye çevrilir." }, 400);
   }
   if (!validDisplayName(displayName)) {
     return json({ error: "Görünen ad 1-40 karakter olmalı." }, 400);
@@ -48,8 +48,12 @@ export async function POST(request: Request) {
        values ($1, $2, $3, $4)`,
       [id, username, displayName, await hashPassword(password)],
     );
-  } catch {
-    return json({ error: "Bu kullanıcı adı alınmış." }, 409);
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "";
+    if (/unique|duplicate/i.test(message)) {
+      return json({ error: "Bu kullanıcı adı alınmış. Giriş sekmesinden oturum açın." }, 409);
+    }
+    return json({ error: "Hesap oluşturulamadı. Biraz sonra yeniden deneyin." }, 500);
   }
 
   await ensureGeneralMembership(id);

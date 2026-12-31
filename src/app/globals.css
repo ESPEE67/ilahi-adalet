@@ -50,10 +50,18 @@ img {
   min-height: 100dvh;
   display: grid;
   place-items: center;
+  overflow: auto;
   padding: 24px 16px calc(24px + env(safe-area-inset-bottom));
   background:
     radial-gradient(circle at top, rgba(224, 177, 90, 0.28), transparent 42%),
     linear-gradient(180deg, #f8f1e6 0%, #efe2cf 100%);
+}
+
+.landing {
+  width: min(920px, 100%);
+  display: grid;
+  gap: 18px;
+  align-items: start;
 }
 
 .auth-card {
@@ -185,6 +193,39 @@ img {
   color: var(--muted);
   font-size: 0.88rem;
   line-height: 1.4;
+}
+
+.quote-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  padding: 22px 22px 24px;
+}
+
+.quote-card h2 {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.quote-card blockquote {
+  margin-top: 12px;
+  white-space: pre-line;
+  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+@media (min-width: 860px) {
+  .landing {
+    grid-template-columns: minmax(0, 440px) minmax(280px, 1fr);
+  }
+
+  .quote-card {
+    margin-top: 28px;
+  }
 }
 
 .chat-shell {
@@ -403,6 +444,15 @@ img {
 }
 
 @media (max-width: 800px) {
+  .auth-page {
+    place-items: start center;
+    padding-top: 12px;
+  }
+
+  .auth-hero {
+    height: 132px;
+  }
+
   .chat-body {
     grid-template-columns: 1fr;
   }

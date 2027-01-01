@@ -83,6 +83,12 @@ Her şey sabır ve tahammül meselesi… 🌿
 
 🤲 Sabret, Rabbine güven`;
 
+const TOPARLANMA = `Hayatın en dar günlerini yaşadım. Uykusuz geceler, ağır sabahlar, hiçbir şeyin içimi doldurmadığı zamanlar oldu. O günlerde şunu öğrendim: Kalp daraldığında dünya ne verse yetmiyor.
+
+Bugün aynı yükü taşıyan biri varsa ona tek sözüm şu: Namazını bırakma, duanı eksik etme. İnsan gücünün bittiği yerde Allah'a sığınmayı öğrenince yükü hafifliyor, kapılar birer birer açılıyor.
+
+Benim toparlanmam böyle başladı. Belki sana da bir umut olur. 🤍`;
+
 function formatTime(value: string): string {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return "";
@@ -417,6 +423,10 @@ export function ChatApp() {
           <section className="quote-card" aria-labelledby="yusuf-hatirlatma">
             <h2 id="yusuf-hatirlatma">🌙 Yusuf Suresi’nden bir hatırlatma…</h2>
             <blockquote>{YUSUF_HATIRLATMA}</blockquote>
+          </section>
+          <section className="quote-card" aria-labelledby="toparlanma">
+            <h2 id="toparlanma">Toparlanma</h2>
+            <blockquote>{TOPARLANMA}</blockquote>
           </section>
         </div>
         </div>

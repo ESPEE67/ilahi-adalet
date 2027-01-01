@@ -78,6 +78,11 @@ Yeni yıl hepimize hayırlı olsun.
 
 Âmin. 🤍✨`;
 
+const YUSUF_HATIRLATMA = `Her imtihanın sonunda bir mükâfat vardır. 🤍
+Her şey sabır ve tahammül meselesi… 🌿
+
+🤲 Sabret, Rabbine güven`;
+
 function formatTime(value: string): string {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return "";
@@ -408,6 +413,10 @@ export function ChatApp() {
           <section className="quote-card" aria-labelledby="yeni-yil-duasi">
             <h2 id="yeni-yil-duasi">2027 Duası</h2>
             <blockquote>{YENI_YIL_DUASI}</blockquote>
+          </section>
+          <section className="quote-card" aria-labelledby="yusuf-hatirlatma">
+            <h2 id="yusuf-hatirlatma">🌙 Yusuf Suresi’nden bir hatırlatma…</h2>
+            <blockquote>{YUSUF_HATIRLATMA}</blockquote>
           </section>
         </div>
         </div>
